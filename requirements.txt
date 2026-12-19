@@ -1,0 +1,6 @@
+Flask
+gunicorn
+python-dotenv
+flask-cors
+paho-mqtt
+supabase
